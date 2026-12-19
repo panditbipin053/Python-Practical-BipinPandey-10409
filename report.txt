@@ -1,0 +1,13 @@
+SERVER LOG REPORT
+Lines: 24
+Words: 144
+Characters: 1144
+INFO: 8
+WARNING: 8
+ERROR: 8
+Top 5 words:
+  info: 8
+  user: 8
+  login: 8
+  successful: 8
+  warning: 8
